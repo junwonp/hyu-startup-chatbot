@@ -48,7 +48,7 @@ const App = () => {
       <div className={open ? "chatbot active" : "chatbot inactive"}>
         <iframe
           className="chatbot-iframe"
-          src="https://chatbot-deploy-slka.vercel.app/PU4VlBbloEpiOth2YZh9"
+          src="https://orca-chatbot.vercel.app/PU4VlBbloEpiOth2YZh9"
           title="chatbot"
         />
       </div>
