@@ -69,7 +69,7 @@
   border-radius: 10px;
   border: none;
   display: block;
-  height: 800px;
+  height: 700px;
   width: 380px;
 
   @media (max-width: 768px) {
