@@ -5,10 +5,11 @@ const App = () => (
       style={{
         border: "none",
         display: "block",
-        height: "100vh",
-        width: "100vw",
+        height: "100dvh",
+        width: "100dvw",
       }}
       title="startup.hanyang.ac.kr"
+      scrolling="no"
     />
   </div>
 );
