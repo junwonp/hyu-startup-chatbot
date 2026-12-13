@@ -1,18 +1,18 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="ko">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta name="description" content="orca chatbot demo page" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    <title>Chatbot Demo Page</title>
+    <meta name="description" content="한양대학교 창업지원단 챗봇 데모 페이지" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>창업지원단 챗봇 데모</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
-    <script type="text/javascript">
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- Orca chatbot widget: the thing this page demonstrates -->
+    <script>
       (function (d, t) {
         var v = d.createElement(t),
           s = d.getElementsByTagName(t)[0];
